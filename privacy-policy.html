@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası — Konum Alarmı</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: #1f2937;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px;
+      background-color: #f9fafb;
+    }
+    .card {
+      background: #ffffff;
+      padding: 28px 32px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    h1 { font-size: 1.75rem; margin-top: 0; color: #111827; }
+    h2 { font-size: 1.2rem; margin-top: 24px; color: #111827; }
+    p, li { font-size: 0.98rem; color: #374151; }
+    .meta { font-size: 0.9rem; color: #6b7280; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Gizlilik Politikası — Konum Alarmı</h1>
+    <p class="meta"><strong>Son güncelleme:</strong> Aralık 2026  |  <strong>Geliştirici:</strong> İrem GÜNGÖR </p>
+
+    <p>
+      <strong>Konum Alarmı</strong> uygulaması, kullanıcılarının gizliliğine önem verir.
+      Bu gizlilik politikası, uygulamayı kullandığınızda hangi verilerin nasıl işlendiğini açıklar.
+    </p>
+
+    <h2>1. Toplanan ve Kullanılan Veriler</h2>
+    <ul>
+      <li><strong>Ön Plan ve Arka Plan Konum Verisi:</strong> Uygulama, belirlediğiniz hedefe yaklaştığınızda alarm çalabilmesi için cihazınızın GPS konumunu yalnızca aktif bir konum alarmı kurduğunuzda (uygulama kapalıyken veya ekran kilitliyken dahi) kullanır. Konum verileriniz geliştirici sunucularına kaydedilmez veya üçüncü taraflara satılmaz.</li>
+      <li><strong>Yerel Depolama (Cihaz İçi):</strong> Favori duraklarınız, seçtiğiniz alarm yarıçapı ve aktif alarm ayarlarınız yalnızca cihazınızın kendi hafızasında (AsyncStorage) saklanır.</li>
+      <li><strong>Arama Sorguları:</strong> Arama çubuğuna yazdığınız yer/adres sorguları, ilgili sonuçları getirmek amacıyla güvenli bir ara sunucu (Cloudflare Worker) üzerinden Google Places API veya OpenStreetMap (Photon) servislerine iletilir. Yakındaki sonuçları öne çıkarmak için tam koordinatınız değil, yaklaştırılmış (yuvarlanmış) konum bilgisi gönderilir.</li>
+    </ul>
+
+    <h2>2. İzinler</h2>
+    <ul>
+      <li><strong>Konum (Ön Plan & Arka Plan):</strong> Haritada konumunuzu göstermek ve hedef yarıçapa girdiğinizde alarmı tetiklemek için gereklidir.</li>
+      <li><strong>Bildirimler ve Alarm Sesi:</strong> Hedefe ulaştığınızda yüksek öncelikli uyarı bildirimi ve alarm sesi çalmak için kullanılır.</li>
+    </ul>
+
+    <h2>3. Verilerin Saklanması ve Silinmesi</h2>
+    <p>
+      Geliştirici tarafından herhangi bir kullanıcı hesabı oluşturulmaz veya uzak veritabanında kişisel veri tutulmaz.
+      Favori duraklarınızı uygulama içinden dilediğiniz zaman silebilirsiniz; uygulamayı cihazınızdan kaldırdığınızda tüm yerel veriler otomatik olarak silinir.
+    </p>
+
+    <h2>4. Üçüncü Taraf Hizmetler</h2>
+    <p>Uygulama, harita gösterimi ve adres araması için aşağıdaki üçüncü taraf hizmetleri kullanır:</p>
+    <ul>
+      <li>Google Maps SDK & Google Places API</li>
+      <li>OpenStreetMap / Photon (yedek arama servisi)</li>
+      <li>Cloudflare Workers (API istek yönlendirmesi)</li>
+    </ul>
+
+    <h2>5. İletişim</h2>
+    <p>
+      Bu gizlilik politikası hakkında sorularınız için bizimle şu adresten iletişime geçebilirsiniz:<br />
+      <strong>E-posta:</strong> <a href="mailto:iremgungor1403@gmail.com">iremgungor1403@gmail.com</a>
+    </p>
+  </div>
+</body>
+</html>
